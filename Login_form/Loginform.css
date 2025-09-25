@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,500&display=swap');
+
+body {
+  background: #f5f5f5;
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.google-signup {
+  background: #fff;
+  max-width: 400px;
+  margin: 40px auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(60,60,60,0.08);
+  padding: 40px 32px 30px 32px;
+  text-align: center;
+}
+
+.google-logo {
+  width: 100px;
+  margin-bottom: 18px;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #202124;
+  margin-bottom: 26px;
+  margin-top: 0;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 26px;
+  text-align: left;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 14px 38px 14px 12px;
+  font-size: 17px;
+  border: 1.5px solid #dadce0;
+  border-radius: 4px;
+  outline: none;
+  transition: border 0.2s;
+  background: #fafafa;
+}
+
+.input-box input:focus {
+  border-color: #4285f4;
+  background: #fff;
+}
+
+.input-box label {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  color: #80868b;
+  font-size: 15px;
+  pointer-events: none;
+  transition: 0.2s;
+  background: #fff;
+  padding: 0 3px;
+}
+
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown):not(:focus) + label {
+  top: -9px;
+  font-size: 13px;
+  color: #4285f4;
+}
+.input-box .show-password {
+  position: absolute;
+  right: 12px;
+  top: 14px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #959595;
+}
+
+.policy {
+  font-size: 13px;
+  color: #656565;
+  margin-bottom: 18px;
+}
+
+.policy a {
+  color: #4285f4;
+  text-decoration: none;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #4285f4;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.15s;
+}
+
+.btn:hover {
+  background: #2574d3;
+}
+
+.login-link {
+  font-size: 15px;
+  color: #4a4a4a;
+  margin-top: 14px;
+}
+
+.login-link a {
+  color: #4285f4;
+  text-decoration: none;
+}
